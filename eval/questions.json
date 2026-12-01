@@ -1,0 +1,20 @@
+[
+  {"type": "direct", "question": "How many days per week can I work from home?", "found": true, "conflict": false, "doc": "WFH Policy", "page": 1},
+  {"type": "direct", "question": "What is the minimum password length?", "found": true, "conflict": false, "doc": "Security SOP", "page": 1},
+  {"type": "direct", "question": "Is multi-factor authentication mandatory?", "found": true, "conflict": false, "doc": "Security SOP", "page": 1},
+  {"type": "direct", "question": "How many weeks of maternity leave do employees get?", "found": true, "conflict": false, "doc": "Leave Policy", "page": 2},
+  {"type": "direct", "question": "How many days of paternity leave are given?", "found": true, "conflict": false, "doc": "Leave Policy", "page": 2},
+  {"type": "direct", "question": "What is the monthly internet reimbursement for working from home?", "found": true, "conflict": false, "doc": "WFH Policy", "page": 1},
+  {"type": "paraphrased", "question": "How often do I have to change my password?", "found": true, "conflict": false, "doc": "Security SOP", "page": 1},
+  {"type": "paraphrased", "question": "Can I plug a USB pen drive into my work laptop?", "found": true, "conflict": false, "doc": "Security SOP", "page": 2},
+  {"type": "paraphrased", "question": "I clicked a phishing email, how quickly must I report it?", "found": true, "conflict": false, "doc": "Security SOP", "page": 2},
+  {"type": "paraphrased", "question": "Which hours must I be online while working remotely?", "found": true, "conflict": false, "doc": "WFH Policy", "page": 1},
+  {"type": "conflicting", "question": "What is the daily meal allowance on business travel?", "found": true, "conflict": true, "doc": "Expense Policy", "page": 1},
+  {"type": "conflicting", "question": "How many days of paid annual leave do employees get?", "found": true, "conflict": true, "doc": "Leave Policy", "page": 1},
+  {"type": "conflicting", "question": "What is the maximum hotel reimbursement per night?", "found": true, "conflict": true, "doc": "Expense Policy", "page": 1},
+  {"type": "conflicting", "question": "Within how many days must expense claims be submitted?", "found": true, "conflict": true, "doc": "Expense Policy", "page": 2},
+  {"type": "conflicting", "question": "How many paid sick leave days do I get per year?", "found": true, "conflict": true, "doc": "Leave Policy", "page": 1},
+  {"type": "unanswerable", "question": "What is the pet insurance policy?", "found": false, "conflict": false},
+  {"type": "unanswerable", "question": "Does the company reimburse gym membership?", "found": false, "conflict": false},
+  {"type": "unanswerable", "question": "What is the vesting schedule for stock options?", "found": false, "conflict": false}
+]

@@ -1,0 +1,14 @@
+pymupdf>=1.24
+langchain-text-splitters>=0.3
+langchain-openai>=0.2
+openai>=1.40
+chromadb>=0.5
+rank-bm25>=0.2.2
+pydantic>=2.6
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+python-dotenv>=1.0
+streamlit>=1.32
+requests>=2.31
+reportlab>=4.0

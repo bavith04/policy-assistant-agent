@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/chroma/
+data/app.db
+eval/results.json
+.DS_Store
