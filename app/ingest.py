@@ -2,7 +2,7 @@
 import re
 from pathlib import Path
 
-import fitz  # PyMuPDF
+import pymupdf
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from app.config import CHUNK_OVERLAP, CHUNK_SIZE, POLICY_DIR
@@ -28,7 +28,7 @@ def load_chunks(folder: Path = POLICY_DIR) -> list[Chunk]:
     chunks = []
     for pdf in sorted(folder.glob("*.pdf")):
         meta = parse_filename(pdf)
-        with fitz.open(pdf) as doc:
+        with pymupdf.open(pdf) as doc:
             for page_no, page in enumerate(doc, start=1):
                 for i, text in enumerate(splitter.split_text(page.get_text())):
                     chunks.append(Chunk(id=f"{pdf.stem}-p{page_no}-{i}", text=text.strip(), page=page_no, **meta))
