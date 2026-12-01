@@ -2,6 +2,8 @@
 
 A RAG assistant that answers employee questions from company policy PDFs (HR, Leave, Expense, WFH, IT Security) with **page-level citations**, **flags conflicts between policy versions** instead of guessing, and **refuses honestly** when the answer isn't in the documents.
 
+![Policy Assistant Agent Demo](docs/demo.png)
+
 ```
 Q: What is the daily meal allowance on business travel?
 ⚠️ Version conflict: Expense Policy v1 (p.1) caps meals at INR 2,000/day, v2 (p.1) at INR 3,500/day.
